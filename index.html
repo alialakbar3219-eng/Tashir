@@ -58,6 +58,7 @@
   .del{opacity:0;color:var(--mut);cursor:pointer;padding:0 4px;font-size:12px}
   .row:hover .del{opacity:1}
   .del:hover{color:#ff6361}
+  .ren{width:100%;background:var(--elev);border:1px solid var(--acc);border-radius:6px;color:var(--fg);font:13.5px var(--font);padding:1px 6px;outline:none;font-style:normal}
   .addl{margin:2px 4px 6px 37px}
   .addl input{width:100%;background:transparent;border:1px dashed transparent;border-radius:7px;color:var(--fg);font:12.5px var(--font);padding:5px 8px;outline:none}
   .addl input:hover{border-color:#33333a}
@@ -198,7 +199,7 @@ function row(it,subj,sec){
   const r=document.createElement('div');
   r.className='row'+(d?' done':'')+(it.marked?' auto':'')+(it.planned?' planned':'')+(sel&&D.assign[k]!==sel?' dim':'');
   r.innerHTML=`<span class="ck" title="${it.marked?'Marked (- M file found)':'Not marked yet (no - M file)'}">${CK}</span>
-    <div class="txt"><div class="nm">${esc(it.name)}${it.w>1?`<span class="w2">×${it.w}</span>`:''}${it.planned?'<span class="tag">PLANNED</span>':''}${it.planned&&!RO?'<span class="del" title="Remove">✕</span>':''}</div>
+    <div class="txt"><div class="nm">${esc(it.name)}${it.w>1?`<span class="w2">×${it.w}</span>`:''}${it.planned?'<span class="tag">PLANNED</span>':''}${it.planned&&!RO?'<span class="del ed" title="Rename">✎</span><span class="del rm" title="Remove">✕</span>':''}</div>
     <div class="meta">${RO?`<span class="doc" style="pointer-events:none">${doc?'Dr. '+esc(doc):''}</span>`:`<input class="doc" placeholder="Doctor" value="${esc(doc)}" spellcheck="false">`}
     ${p?`<span class="chip"><span class="dot" style="background:${p.color}"></span>${esc(p.name)}</span>`:(RO?'':'<span class="chip none">+ Marker</span>')}</div></div>`;
   if(!RO){
@@ -206,7 +207,13 @@ function row(it,subj,sec){
     const saveDoc=async()=>{const v=di.value.trim();if(v===(D.doctor[k]||''))return;if(v)D.doctor[k]=v;else delete D.doctor[k];await api('/api/doctor',{k,name:v})};
     di.onblur=saveDoc; di.onkeydown=e=>{if(e.key==='Enter'){di.blur()}};
     const ch=r.querySelector('.chip'); if(ch) ch.onclick=()=>{open=open===k?null:k;render()};
-    const dl=r.querySelector('.del'); if(dl) dl.onclick=async()=>{D=await api('/api/plan/del',{k,subject:subj,section:sec});render()};
+    const ed=r.querySelector('.ed'); if(ed){const edit=()=>{const nm=r.querySelector('.nm');
+        nm.innerHTML=`<input class="ren" value="${esc(it.name)}" spellcheck="false">`;const ri=nm.querySelector('input');ri.focus();ri.select();
+        let doneE=false;const fin=async ok=>{if(doneE)return;doneE=true;const v=ri.value.trim();
+          if(ok&&v&&v!==it.name) D=await api('/api/plan/rename',{k,name:v});render()};
+        ri.onkeydown=e=>{if(e.key==='Enter')fin(true);if(e.key==='Escape')fin(false)};ri.onblur=()=>fin(true)};
+      ed.onclick=edit;r.querySelector('.nm').ondblclick=edit}
+    const dl=r.querySelector('.rm'); if(dl) dl.onclick=async()=>{D=await api('/api/plan/del',{k,subject:subj,section:sec});render()};
   }
   if(it.path) r.querySelector('.nm').ondblclick=()=>api('/api/open',{path:it.path});
   if(open!==k) return r;
