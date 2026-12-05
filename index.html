@@ -97,6 +97,8 @@
   .p .pn div:first-child{font-weight:600;font-size:13.5px}
   .p .pn div:last-child{font-size:11.5px;color:var(--fg2);font-variant-numeric:tabular-nums}
   .p .big{font:700 18px var(--font);font-variant-numeric:tabular-nums}
+  .pedit{display:flex;gap:5px}
+  .pedit .pc1{width:56px;flex:none;text-align:center}
   .p .x{opacity:0;color:var(--mut);cursor:pointer;padding:2px 4px}
   .p:hover .x{opacity:1}
   .p .x:hover{color:#ff6361}
@@ -238,9 +240,15 @@ function side(){
     const e=document.createElement('div');e.className='p'+(sel===p.id?' sel':'');
     e.innerHTML=`<div class="av" style="background:${p.color}">${esc(initials(p))}</div>
       <div class="pn"><div>${esc(p.name)}</div><div>${left?left+' left':'All done'}</div></div>
-      <div class="big" title="Lectures marked">${done}</div><span class="x" title="Delete">✕</span>`;
+      <div class="big" title="Lectures marked">${done}</div><span class="x pe" title="Rename">✎</span><span class="x" title="Delete">✕</span>`;
+    e.querySelector('.pe').onclick=()=>{const pn=e.querySelector('.pn');
+      pn.innerHTML=`<div class="pedit"><input class="ren pn1" value="${esc(p.name)}" placeholder="Name"><input class="ren pc1" value="${esc(p.code||'')}" placeholder="Code" maxlength="4"></div>`;
+      const a=pn.querySelector('.pn1'),c=pn.querySelector('.pc1');a.focus();a.select();
+      const fin=async ok=>{if(ok&&a.value.trim()) D=await api('/api/person/edit',{id:p.id,name:a.value,code:c.value});render()};
+      [a,c].forEach(i=>{i.onclick=ev=>ev.stopPropagation();i.onkeydown=ev=>{if(ev.key==='Enter')fin(true);if(ev.key==='Escape')fin(false)}});
+      e.onclick=null};
     e.onclick=ev=>{if(ev.target.classList.contains('x'))return;sel=sel===p.id?null:p.id;filt();render()};
-    e.querySelector('.x').onclick=async()=>{if(!confirm('Delete '+p.name+'? Their assigned lectures become unassigned.'))return;
+    e.querySelector('.x:not(.pe)').onclick=async()=>{if(!confirm('Delete '+p.name+'? Their assigned lectures become unassigned.'))return;
       D=await api('/api/person/del',{id:p.id});if(sel===p.id)sel=null;filt();render()};
     box.appendChild(e);
   });
