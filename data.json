@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796825041476,
+ "updated": 1796825043472,
  "people": [
   {
    "id": "3219ec85",
@@ -795,7 +795,7 @@
        "k": "Pathology/Theoretical/lec24",
        "name": "Lec24 - Anaemia",
        "w": 1,
-       "done": true
+       "done": false
       },
       {
        "k": "Pathology/Theoretical/lec25",
