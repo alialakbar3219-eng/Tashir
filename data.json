@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796839063943,
+ "updated": 1796839071135,
  "people": [
   {
    "id": "3219ec85",
@@ -115,6 +115,12 @@
    "name": "علا",
    "code": "",
    "color": "#f472b6"
+  },
+  {
+   "id": "33d9da00",
+   "name": "ارقم",
+   "code": "Aq",
+   "color": "#facc15"
   }
  ],
  "subjects": [
