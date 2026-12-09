@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796828284285,
+ "updated": 1796828291354,
  "people": [
   {
    "id": "3219ec85",
@@ -103,6 +103,12 @@
    "name": "تبارك",
    "code": "",
    "color": "#a78bfa"
+  },
+  {
+   "id": "9a27ecaf",
+   "name": "فاطمة",
+   "code": "",
+   "color": "#2dd4bf"
   }
  ],
  "subjects": [
