@@ -349,10 +349,9 @@ function render(){
     const isOpen = openState[subj.name] || sel;
     const col = document.createElement('div');
     col.className = 'col' + (subj.target ? ' focus' : '') + (isOpen ? '' : ' closed');
-    const tg = ED() ? `<span class="tgt">Total <input type="number" min="0" inputmode="numeric" value="${subj.target||''}" placeholder="–"></span>` : '';
     col.innerHTML = `<div class="ch"><div class="l1">${CHEV}<div class="n">${esc(subj.name)}</div></div>
-      <div class="st"><span>✓ ${t.done}/${t.tot}</span><span>Assigned ${t.asg}</span><span>Left ${t.left}</span>${tg}</div>
-      <div class="bar"><i style="width:${t.tot?t.done/t.tot*100:0}%;background:var(--ok)"></i><i style="width:${t.tot?t.asg/t.tot*100:0}%;background:var(--acc)"></i></div></div>
+      <div class="st"><span>${t.done}/${t.tot}</span></div>
+      <div class="bar"><i style="width:${t.tot?t.done/t.tot*100:0}%;background:var(--ok)"></i></div></div>
       <div class="list"></div>`;
     col.querySelector('.ch').onclick = e => { if (e.target.tagName === 'INPUT') return; openState[subj.name] = !isOpen; render(); };
     const ti = col.querySelector('.tgt input');
