@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796826014697,
+ "updated": 1796826024706,
  "people": [
   {
    "id": "3219ec85",
@@ -437,12 +437,6 @@
       {
        "k": "Immunology/Theoritical/lec20",
        "name": "Lec20 - Immunodeficiency",
-       "w": 1,
-       "done": false
-      },
-      {
-       "k": "Immunology/Theoritical/lec21",
-       "name": "Lec21 - Tolerance",
        "w": 1,
        "done": false
       },
@@ -1469,7 +1463,6 @@
   "Internal Medicine/Theoretical/~immunological disease": "Aws Sabah",
   "Immunology/Theoritical/lec20": "Haider Faisal",
   "Immunology/Theoritical/lec18": "Ahmed Abdul-Hassan Abbas",
-  "Immunology/Theoritical/lec21": "Mohammed R.Ali",
   "Immunology/Theoritical/lec22": "Ahmed Abdul-Hassan Abbas",
   "Immunology/Theoritical/lec23": "Ahmed Abdul-Hassan Abbas",
   "Pharmacology/Theoretical/lec27": "Ahmed Abu Raghif",
