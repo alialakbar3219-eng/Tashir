@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796828291354,
+ "updated": 1796828293067,
  "people": [
   {
    "id": "3219ec85",
@@ -109,6 +109,12 @@
    "name": "فاطمة",
    "code": "",
    "color": "#2dd4bf"
+  },
+  {
+   "id": "d1d7b1de",
+   "name": "علا",
+   "code": "",
+   "color": "#f472b6"
   }
  ],
  "subjects": [
