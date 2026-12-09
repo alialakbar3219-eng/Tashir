@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796825113487,
+ "updated": 1796825121028,
  "people": [
   {
    "id": "3219ec85",
@@ -1298,7 +1298,8 @@
   "Pharmacology/Theoretical/lec27": "e065ac82",
   "Internal Medicine/Theoretical/~poisoning": "3219ec85",
   "Internal Medicine/Theoretical/nephro5": "3219ec85",
-  "Pathology/Theoretical/lec29": "fdc40da2"
+  "Pathology/Theoretical/lec29": "fdc40da2",
+  "Pathology/Theoretical/lec31": "fdc40da2"
  },
  "doctor": {
   "Immunology/Theoritical/lec4": "Mohammed R.Ali",
