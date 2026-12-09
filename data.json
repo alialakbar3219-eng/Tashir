@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796827821273,
+ "updated": 1796828032615,
  "people": [
   {
    "id": "3219ec85",
@@ -412,7 +412,7 @@
       },
       {
        "k": "Immunology/Theoritical/lec14",
-       "name": "Lec14+15 - Immune response to infectious diseases",
+       "name": "Lec14+15 - IR to infectious diseases",
        "w": 2,
        "done": false
       },
