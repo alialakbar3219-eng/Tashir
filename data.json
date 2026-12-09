@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796839087390,
+ "updated": 1796839615372,
  "people": [
   {
    "id": "3219ec85",
@@ -857,7 +857,7 @@
        "k": "Pathology/Theoretical/lec30",
        "name": "Lec30 - Hemostasis",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Theoretical/lec31",
