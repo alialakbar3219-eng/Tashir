@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796828280475,
+ "updated": 1796828284285,
  "people": [
   {
    "id": "3219ec85",
@@ -97,6 +97,12 @@
    "name": "سجاد",
    "code": "",
    "color": "#c4825a"
+  },
+  {
+   "id": "dfafd1b2",
+   "name": "تبارك",
+   "code": "",
+   "color": "#a78bfa"
   }
  ],
  "subjects": [
