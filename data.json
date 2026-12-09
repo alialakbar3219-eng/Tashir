@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796828575211,
+ "updated": 1796828579083,
  "people": [
   {
    "id": "3219ec85",
@@ -562,7 +562,8 @@
        "k": "Internal Medicine/Theoretical/0 - communication1",
        "name": "0 - Communication1",
        "w": 1,
-       "done": false
+       "done": false,
+       "skip": true
       },
       {
        "k": "Internal Medicine/Theoretical/cns1",
