@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796824753095,
+ "updated": 1796824755932,
  "people": [
   {
    "id": "3219ec85",
@@ -592,7 +592,7 @@
        "k": "Internal Medicine/Theoretical/hema1",
        "name": "Hema1 - Introduction",
        "w": 1,
-       "done": true
+       "done": false
       },
       {
        "k": "Internal Medicine/Theoretical/~immunological disease",
