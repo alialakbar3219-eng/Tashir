@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796828579083,
+ "updated": 1796828593509,
  "people": [
   {
    "id": "3219ec85",
@@ -1010,8 +1010,7 @@
        "k": "Pharmacology/Theoretical/lec1",
        "name": "Lec1 - Genral Pharmacology",
        "w": 1,
-       "done": false,
-       "skip": true
+       "done": false
       },
       {
        "k": "Pharmacology/Theoretical/lec2",
