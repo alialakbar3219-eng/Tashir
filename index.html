@@ -99,10 +99,42 @@
   .pick button:hover{border-color:var(--bd2)}
   .pick button.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--elev))}
   .addl{margin:2px 8px 6px 42px;display:none}
-  .ed .addl{display:block}
+
   .addl input{width:100%;background:transparent;border:1px dashed #33333a;border-radius:8px;font-size:12.5px;padding:7px 9px;outline:none}
   .addl input:focus{border-style:solid;border-color:var(--acc);background:var(--elev)}
   .addl input::placeholder{color:var(--mut)}
+
+  /* sort, sections, skip, end */
+  .sortb{flex:none;width:28px;height:26px;display:grid;place-items:center;border:0;border-radius:7px;background:transparent;color:var(--mut);cursor:pointer;transition:.12s}
+  .sortb svg{width:15px;height:15px}
+  .sortb:hover,.sortb.on{color:var(--fg);background:rgba(255,255,255,.07)}
+  .ch .st{gap:0;font-size:12px}
+  .ch .st b{color:var(--fg);font-weight:600}
+  .tabs{display:flex;gap:3px;margin:0 12px 10px;padding:3px;background:var(--bg2);border:1px solid var(--bd);border-radius:9px}
+  .tabs button{flex:1;border:0;background:transparent;color:var(--fg2);font:500 11.5px var(--font);padding:5px 0;border-radius:6px;cursor:pointer;transition:.12s}
+  .tabs button:hover{color:var(--fg)}
+  .tabs button.on{background:var(--elev);color:var(--fg);box-shadow:0 1px 2px rgba(0,0,0,.4)}
+  .sec .sn{font-weight:600;padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.05);color:var(--fg2)}
+  .sec.th .sn{color:#8ec5ff;background:rgba(10,132,255,.14)}
+  .sec.pr .sn{color:#ffcf7a;background:rgba(255,166,0,.13)}
+  .sec.th .chev{color:#5f9fe6}.sec.pr .chev{color:#d49a3a}
+  .endt{font:600 9.5px var(--font);letter-spacing:.05em;color:var(--fg2);border:1px solid var(--bd2);border-radius:5px;padding:1px 5px}
+  .ck .dash{display:none;width:10px;height:2px;border-radius:1px;background:#d0d0d6}
+  .skip .ck{background:#3a3a41;border-color:#3a3a41}
+  .skip .ck svg{display:none}
+  .skip .ck .dash{display:block}
+  .skip .nm .t{color:var(--mut);text-decoration:line-through;text-decoration-color:rgba(255,255,255,.25)}
+  .skip .meta{opacity:.45}
+  .ck{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+  .addl{gap:6px;align-items:center}
+  .ed .addl{display:flex}
+  .addl input{flex:1;min-width:0}
+  .endb{flex:none;height:31px;padding:0 11px;border-radius:8px;border:1px solid var(--bd2);background:var(--elev);color:var(--fg2);font:600 11.5px var(--font);cursor:pointer;transition:.12s}
+  .endb:hover{color:var(--fg);border-color:color-mix(in srgb,var(--ok) 55%,var(--bd2))}
+  .endnote{flex:1;font-size:12px;color:var(--mut);padding-left:2px}
+  .row{transition:background .12s}
+  .col{transition:border-color .15s}
+  .col:not(.closed){border-color:var(--bd2)}
 
   /* people */
   aside{position:sticky;top:20px;align-self:start;background:var(--panel);border:1px solid var(--bd);border-radius:14px;padding:14px}
@@ -329,13 +361,29 @@ $('#code').onkeydown = e => { if (e.key === 'Enter') tryUnlock(); };
 const ED = () => !!TOKEN;
 const person = id => D.people.find(p => p.id === id);
 const initials = p => p.code || p.name.trim().split(/\s+/).map(w => w[0]).join('').slice(0,2);
-const items = subj => subj.sections.flatMap(s => s.items);
+const items = subj => subj.sections.flatMap(s => s.items).filter(i => !i.skip);      // skipped = "we won't mark it", not counted
 function findItem(d, k){ for (const s of d.subjects) for (const sec of s.sections){ const i = sec.items.findIndex(x => x.k === k); if (i >= 0) return {s, sec, i, it: sec.items[i]}; } return null; }
 function totals(subj){
-  const its = items(subj), have = its.reduce((a,i)=>a+i.w,0), tot = Math.max(have, +subj.target || 0);
+  const its = items(subj), have = its.reduce((a,i)=>a+i.w,0);
+  const skipped = subj.sections.flatMap(s => s.items).filter(i => i.skip).reduce((a,i)=>a+i.w,0);
+  const tot = Math.max(have, (+subj.target || 0) - skipped);
   const done = its.filter(i=>i.done).reduce((a,i)=>a+i.w,0);
   const asg = its.filter(i=>!i.done && D.assign[i.k]).reduce((a,i)=>a+i.w,0);
   return {tot, done, asg, left: tot-done-asg};
+}
+
+/* ---------- sorting (each person's own choice, kept on their device) ---------- */
+const SORTS = [['name','Name'],['num','Number'],['doc','Doctor'],['mark','Marked']];
+const SORTI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13M3 12h9M3 18h5"/><path d="m17 15 3 3 3-3M20 6v12"/></svg>';
+const sortOpen = {};
+function sortMode(subj){ try{ return localStorage.getItem('tashir:sort:' + subj) || 'name'; }catch(e){ return 'name'; } }
+const firstNum = n => { const m = /\d+/.exec(n); return m ? +m[0] : 1e9; };
+function sortItems(list, mode){
+  const by = (f) => [...list].sort((x,y) => { const a = f(x), b = f(y); return a < b ? -1 : a > b ? 1 : (nkey(x.name) < nkey(y.name) ? -1 : 1); });
+  if (mode === 'num')  return by(x => firstNum(x.name));
+  if (mode === 'doc')  return by(x => (D.doctor[x.k] || '\uffff').toLowerCase());
+  if (mode === 'mark') return by(x => x.skip ? 2 : x.done ? 1 : 0);
+  return by(x => nkey(x.name));
 }
 
 /* ---------- render ---------- */
@@ -349,39 +397,55 @@ function render(){
     const isOpen = openState[subj.name] || sel;
     const col = document.createElement('div');
     col.className = 'col' + (subj.target ? ' focus' : '') + (isOpen ? '' : ' closed');
-    col.innerHTML = `<div class="ch"><div class="l1">${CHEV}<div class="n">${esc(subj.name)}</div></div>
-      <div class="st"><span>${t.done}/${t.tot}</span></div>
+    const mode = sortMode(subj.name);
+    col.innerHTML = `<div class="ch"><div class="l1">${CHEV}<div class="n">${esc(subj.name)}</div>
+        <button class="sortb${sortOpen[subj.name]?' on':''}" title="Sort">${SORTI}</button></div>
+      <div class="st"><b>${t.done}</b><span>/${t.tot}</span></div>
       <div class="bar"><i style="width:${t.tot?t.done/t.tot*100:0}%;background:var(--ok)"></i></div></div>
+      ${sortOpen[subj.name] ? `<div class="tabs">${SORTS.map(([m,l]) => `<button data-m="${m}" class="${m===mode?'on':''}">${l}</button>`).join('')}</div>` : ''}
       <div class="list"></div>`;
-    col.querySelector('.ch').onclick = e => { if (e.target.tagName === 'INPUT') return; openState[subj.name] = !isOpen; render(); };
-    const ti = col.querySelector('.tgt input');
-    if (ti) ti.onchange = () => { const n = Math.max(0, +ti.value || 0); change(d => { const s = d.subjects.find(x=>x.name===subj.name); if (s) s.target = n || null; }, `target ${subj.name}`); };
+    col.querySelector('.ch').onclick = e => { if (e.target.closest('.sortb')) return; openState[subj.name] = !isOpen; render(); };
+    col.querySelector('.sortb').onclick = () => { sortOpen[subj.name] = !sortOpen[subj.name]; render(); };
+    col.querySelectorAll('.tabs button').forEach(bt => bt.onclick = () => {
+      try{ localStorage.setItem('tashir:sort:' + subj.name, bt.dataset.m); }catch(e){}
+      openState[subj.name] = true; render(); });
     const list = col.querySelector('.list');
     if (isOpen) subj.sections.forEach(sec => {
       const key = subj.name + '/' + sec.name, sOpen = openState[key] || sel;
-      const sd = sec.items.filter(i=>i.done).reduce((a,i)=>a+i.w,0), st = sec.items.reduce((a,i)=>a+i.w,0);
+      const live = sec.items.filter(i => !i.skip);
+      const sd = live.filter(i=>i.done).reduce((a,i)=>a+i.w,0), st = live.reduce((a,i)=>a+i.w,0);
       if (sec.name){
-        const h = document.createElement('div'); h.className = 'sec' + (sOpen ? '' : ' closed');
-        h.innerHTML = `${CHEV}${esc(sec.name)}<span class="sc">${sd}/${st}</span>`;
+        const kind = /^theor/i.test(sec.name) ? 'th' : /^(pract|lab)/i.test(sec.name) ? 'pr' : '';
+        const h = document.createElement('div'); h.className = 'sec ' + kind + (sOpen ? '' : ' closed');
+        h.innerHTML = `${CHEV}<span class="sn">${esc(sec.name)}</span>${sec.ended ? '<span class="endt">Ended</span>' : ''}<span class="sc">${sd}/${st}</span>`;
         h.onclick = () => { openState[key] = !sOpen; render(); };
         list.appendChild(h);
       }
       const box = document.createElement('div'); box.className = 'items';
       if (!sec.name || sOpen){
-        sec.items.forEach(it => box.appendChild(row(it, subj, sec)));
+        sortItems(sec.items, mode).forEach(it => box.appendChild(row(it, subj, sec)));
         const a = document.createElement('div'); a.className = 'addl';
-        a.innerHTML = '<input placeholder="+ Add lecture (e.g. Lec36 - CVS4)" enterkeyhint="done">';
-        const inp = a.querySelector('input');
-        inp.onkeydown = e => {
-          if (e.key !== 'Enter' || !inp.value.trim()) return;
-          const name = inp.value.trim(), k = subj.name + '/' + sec.name + '/' + uid();
-          openState[key] = true;
-          change(d => { const s = d.subjects.find(x=>x.name===subj.name), se = s && s.sections.find(x=>x.name===sec.name);
-            if (!se || se.items.some(x=>x.name.toLowerCase()===name.toLowerCase())) return;
-            se.items.push({k, name, w: weight(name), done:false}); se.items.sort((x,y)=>nkey(x.name)<nkey(y.name)?-1:1); }, `add ${name}`);
-          setTimeout(() => { const again = [...document.querySelectorAll('.addl input')].find(x => x.dataset.s === key); if (again) again.focus(); }, 30);
-        };
-        inp.dataset.s = key; box.appendChild(a);
+        if (sec.ended){
+          a.innerHTML = '<span class="endnote">No more lectures in this section</span><button class="endb">Reopen</button>';
+        } else {
+          a.innerHTML = '<input placeholder="+ Add lecture (e.g. Lec36 - CVS4)" enterkeyhint="done"><button class="endb" title="All lectures of this section are here">End</button>';
+          const inp = a.querySelector('input');
+          inp.onkeydown = e => {
+            if (e.key !== 'Enter' || !inp.value.trim()) return;
+            const name = inp.value.trim(), k = subj.name + '/' + sec.name + '/' + uid();
+            openState[key] = true;
+            change(d => { const s = d.subjects.find(x=>x.name===subj.name), se = s && s.sections.find(x=>x.name===sec.name);
+              if (!se || se.items.some(x=>x.name.toLowerCase()===name.toLowerCase())) return;
+              se.items.push({k, name, w: weight(name), done:false}); se.items.sort((x,y)=>nkey(x.name)<nkey(y.name)?-1:1); }, `add ${name}`);
+            setTimeout(() => { const again = [...document.querySelectorAll('.addl input')].find(x => x.dataset.s === key); if (again) again.focus(); }, 30);
+          };
+          inp.dataset.s = key;
+        }
+        a.querySelector('.endb').onclick = () => { const v = !sec.ended;
+          if (v && !confirm(`End "${sec.name || subj.name}"? This means all its lectures are already here.`)) return;
+          change(d => { const s = d.subjects.find(x=>x.name===subj.name), se = s && s.sections.find(x=>x.name===sec.name); if (se){ if (v) se.ended = true; else delete se.ended; } },
+                 `${v?'end':'reopen'} ${subj.name} ${sec.name}`); };
+        box.appendChild(a);
       }
       list.appendChild(box);
     });
@@ -397,15 +461,23 @@ function render(){
 function row(it, subj, sec){
   const k = it.k, p = person(D.assign[k]), doc = D.doctor[k] || '';
   const r = document.createElement('div');
-  r.className = 'row' + (it.done ? ' done' : '') + (sel && D.assign[k] !== sel ? ' dim' : '');
+  r.className = 'row' + (it.done ? ' done' : '') + (it.skip ? ' skip' : '') + (sel && D.assign[k] !== sel ? ' dim' : '');
   const chip = p ? `<button class="chip"><span class="dot" style="background:${p.color}"></span>${esc(p.name)}</button>`
                  : (ED() ? '<button class="chip none">+ Marker</button>' : '');
-  r.innerHTML = `<button class="ck" ${ED()?'':'disabled'} aria-label="Marked">${CK}</button>
+  r.innerHTML = `<button class="ck" ${ED()?'':'disabled'} aria-label="Marked" title="${ED() ? 'Tap: marked · Hold: won\'t be marked' : ''}">${CK}<i class="dash"></i></button>
     <div class="txt"><div class="nm"><span class="t">${esc(it.name)}</span>${it.w>1?`<span class="w2">×${it.w}</span>`:''}
       <span class="acts"><button class="rn" title="Rename">✎</button><button class="rm" title="Delete">✕</button></span></div>
       <div class="meta">${ED() ? `<input class="doc" placeholder="Doctor" value="${esc(doc)}" spellcheck="false" enterkeyhint="done">` : (doc ? `<span class="doc">Dr. ${esc(doc)}</span>` : '')}${chip}</div></div>`;
   if (ED()){
-    r.querySelector('.ck').onclick = () => { const v = !it.done; change(d => { const f = findItem(d,k); if (f) f.it.done = v; }, `${v?'mark':'unmark'} ${it.name}`); };
+    const ck = r.querySelector('.ck'); let timer = null, held = false;
+    const setSkip = v => change(d => { const f = findItem(d,k); if (f){ if (v){ f.it.skip = true; f.it.done = false; } else delete f.it.skip; } }, `${v?'skip':'unskip'} ${it.name}`);
+    ck.addEventListener('pointerdown', () => { held = false; clearTimeout(timer);
+      timer = setTimeout(() => { held = true; if (navigator.vibrate) navigator.vibrate(25); const v = !it.skip; setSkip(v); toast(v ? "Won't be marked" : 'Back to normal'); }, 550); });
+    ['pointerup','pointerleave','pointercancel'].forEach(ev => ck.addEventListener(ev, () => clearTimeout(timer)));
+    ck.addEventListener('contextmenu', e => e.preventDefault());
+    ck.onclick = () => { if (held){ held = false; return; }
+      if (it.skip){ setSkip(false); return; }
+      const v = !it.done; change(d => { const f = findItem(d,k); if (f) f.it.done = v; }, `${v?'mark':'unmark'} ${it.name}`); };
     const di = r.querySelector('input.doc');
     const saveDoc = () => { const v = di.value.trim(); if (v === (D.doctor[k]||'')) return; change(d => { if (v) d.doctor[k] = v; else delete d.doctor[k]; }, `doctor ${it.name}`); };
     di.onblur = saveDoc; di.onkeydown = e => { if (e.key === 'Enter') di.blur(); };
