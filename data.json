@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796823988907,
+ "updated": 1796824166642,
  "people": [
   {
    "id": "3219ec85",
@@ -681,7 +681,7 @@
        "k": "Pathology/Theoretical/lec1",
        "name": "Lec1+2 - Introduction and techniques",
        "w": 2,
-       "done": true
+       "done": false
       },
       {
        "k": "Pathology/Theoretical/lec3",
