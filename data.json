@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796828293067,
+ "updated": 1796828311150,
  "people": [
   {
    "id": "3219ec85",
@@ -1313,7 +1313,8 @@
   "Pathology/Theoretical/lec29": "fdc40da2",
   "Pathology/Theoretical/lec31": "fdc40da2",
   "Pathology/Theoretical/lec25": "03cb01ab",
-  "Internal Medicine/Theoretical/hema1": "fdc40da2"
+  "Internal Medicine/Theoretical/hema1": "fdc40da2",
+  "Pathology/Theoretical/lec33": "dfafd1b2"
  },
  "doctor": {
   "Immunology/Theoritical/lec4": "Mohammed R.Ali",
