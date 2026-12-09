@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796825046474,
+ "updated": 1796825048379,
  "people": [
   {
    "id": "3219ec85",
@@ -79,6 +79,12 @@
    "name": "مسدد",
    "code": "",
    "color": "#bc5090"
+  },
+  {
+   "id": "fdc40da2",
+   "name": "رحمة",
+   "code": "Rh",
+   "color": "#58a6ff"
   }
  ],
  "subjects": [
