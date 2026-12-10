@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796910498889,
+ "updated": 1796910523208,
  "people": [
   {
    "id": "3219ec85",
@@ -664,7 +664,7 @@
       },
       {
        "k": "Internal Medicine/Theoretical/nutrition3",
-       "name": "Nutrition3 - Vitamins",
+       "name": "Nutrition2 - Vitamins",
        "w": 1,
        "done": false
       },
