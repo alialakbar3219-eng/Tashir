@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796910523208,
+ "updated": 1796910537762,
  "people": [
   {
    "id": "3219ec85",
@@ -670,7 +670,7 @@
       },
       {
        "k": "Internal Medicine/Theoretical/~poisoning",
-       "name": "Poisoning",
+       "name": "Lec17 - Poisoning",
        "w": 1,
        "done": false
       },
