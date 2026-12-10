@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0D0D0F">
-<title>Marking Dashboard</title>
+<title>Tashir</title>
 <style>
   :root{
     --bg:#0D0D0F; --bg2:#151518; --panel:#1C1C20; --elev:#242428;
@@ -218,7 +218,7 @@
 <div class="app" id="app">
   <main>
     <div class="top">
-      <div><h1>Marking Dashboard</h1><div class="upd" id="upd"></div></div>
+      <div><h1>Tashir</h1><div class="upd" id="upd"></div></div>
       <span class="sp"></span>
       <button class="btn" id="expand" title="Open all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg><span class="lbl">Open all</span></button>
       <button class="btn" id="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="lbl" id="lockl">Edit</span></button>
@@ -350,7 +350,7 @@ async function tryUnlock(){
     TOKEN = t;
     (($('#remember').checked) ? localStorage : sessionStorage).setItem('tashir:k', t);
     D = await readLive();
-    $('#modal').classList.remove('on'); setEditing(true); toast('You can edit now');
+    $('#modal').classList.remove('on'); setEditing(true); toast('You can edit now'); runMigration();
   }catch(e){ $('#err').textContent = e.message === 'auth' ? 'This code no longer works' : e.message; TOKEN = null; }
   finally{ btn.disabled = false; }
 }
@@ -373,14 +373,21 @@ function totals(subj){
 }
 
 /* ---------- sorting (each person's own choice, kept on their device) ---------- */
-const SORTS = [['name','Name'],['num','Number'],['doc','Doctor'],['mark','Marked']];
+const SORTS = [['num','Number'],['doc','Doctor'],['mark','Marked']];
+const SORTS_IM = [['num','Number'],['sys','System'],['doc','Doctor'],['mark','Marked']];
+const isIM = name => /internal\s*medicine/i.test(name);
+const sortsFor = name => isIM(name) ? SORTS_IM : SORTS;
 const SORTI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13M3 12h9M3 18h5"/><path d="m17 15 3 3 3-3M20 6v12"/></svg>';
 const sortOpen = {};
-function sortMode(subj){ try{ return localStorage.getItem('tashir:sort:' + subj) || 'name'; }catch(e){ return 'name'; } }
-const firstNum = n => { const m = /\d+/.exec(n); return m ? +m[0] : 1e9; };
+function sortMode(subj){ let m = 'num'; try{ m = localStorage.getItem('tashir:sort:' + subj) || 'num'; }catch(e){}
+  return sortsFor(subj).some(([k]) => k === m) ? m : 'num'; }
+/* "Lec02 - GIT1 - Bile" -> "git"; lectures with no system go last */
+const sysOf = n => { const m = /-\s*([A-Za-z]+)\d+\s*-/.exec(n); return m ? m[1].toLowerCase() : '\uffff'; };
+const firstNum = n => { const l = /\blec\s*(\d+)/i.exec(n); if (l) return +l[1]; const m = /\d+/.exec(n); return m ? 1e6 + +m[0] : 1e9; };
 function sortItems(list, mode){
   const by = (f) => [...list].sort((x,y) => { const a = f(x), b = f(y); return a < b ? -1 : a > b ? 1 : (nkey(x.name) < nkey(y.name) ? -1 : 1); });
-  if (mode === 'num')  return by(x => firstNum(x.name));
+  if (mode === 'num')  return by(x => String(firstNum(x.name)).padStart(10,'0'));
+  if (mode === 'sys')  return by(x => sysOf(x.name) + '|' + String(firstNum(x.name)).padStart(10,'0'));
   if (mode === 'doc')  return by(x => (D.doctor[x.k] || '\uffff').toLowerCase());
   if (mode === 'mark') return by(x => x.skip ? 2 : x.done ? 1 : 0);
   return by(x => nkey(x.name));
@@ -402,7 +409,7 @@ function render(){
         <button class="sortb${sortOpen[subj.name]?' on':''}" title="Sort">${SORTI}</button></div>
       <div class="st"><b>${t.done}</b><span>/${t.tot}</span></div>
       <div class="bar"><i style="width:${t.tot?t.done/t.tot*100:0}%;background:var(--ok)"></i></div></div>
-      ${sortOpen[subj.name] ? `<div class="tabs">${SORTS.map(([m,l]) => `<button data-m="${m}" class="${m===mode?'on':''}">${l}</button>`).join('')}</div>` : ''}
+      ${sortOpen[subj.name] ? `<div class="tabs">${sortsFor(subj.name).map(([m,l]) => `<button data-m="${m}" class="${m===mode?'on':''}">${l}</button>`).join('')}</div>` : ''}
       <div class="list"></div>`;
     col.querySelector('.ch').onclick = e => { if (e.target.closest('.sortb')) return; openState[subj.name] = !isOpen; render(); };
     col.querySelector('.sortb').onclick = () => { sortOpen[subj.name] = !sortOpen[subj.name]; render(); };
@@ -550,11 +557,36 @@ $('#expand').onclick = () => {
   $('#expand').querySelector('.lbl').textContent = anyClosed ? 'Close all' : 'Open all'; render();
 };
 
+/* ---------- one-time update: Internal Medicine lecture names (Dec 2026) ---------- */
+const MIG = 'im-names-2026-12-10';
+const IM_NAMES = {
+  '0 - communication1':'Lec01 - Communication', 'git1':'Lec02 - GIT1 - Bile & Jaundice', 'nephro1':'Lec03 - Nephro1 - Oedema & Ascites',
+  'nephro2':'Lec04 - Nephro2 - Proteinuria & Hematuria', 'respa1':'Lec05 - Resp1 - Cough & Hemoptysis', 'git2':'Lec06 - GIT2 - Diarrhea & Constipation',
+  'git3':'Lec07 - GIT3 - Weight Loss & Obesity', 'respa2':'Lec08 - Resp2 - Dyspnea & Cyanosis', 'cns1':'Lec09 - CNS1 - Consciousness',
+  'cns2':'Lec10 - CNS2 - Pain', 'nephro3':'Lec11 - Nephro3 - Fluid & Electrolytes', 'nephro4':'Lec12 - Nephro4 - Hypo-Hyper Na & K',
+  'hema1':'Lec13 - Hematology Introduction', 'nephro5':'Lec14 - Nephro5 - Acid Base Disturbances', 'nutrition1':'Lec15 - Nutritional Disorders',
+  '~immunological disease':'Lec16 - Immunological Diseases'};
+/* match by the old name's start too, in case a lecture was re-added */
+const IM_OLD = {'0 - communication':'0 - communication1','cns1 ':'cns1','cns2 ':'cns2','git1 ':'git1','git2 ':'git2','git3 ':'git3','hema1 ':'hema1',
+  'nephro1 ':'nephro1','nephro2 ':'nephro2','nephro3 ':'nephro3','nephro4 ':'nephro4','nephro5 ':'nephro5','nutrition1 ':'nutrition1',
+  'respa1 ':'respa1','respa2 ':'respa2','immunological disease':'~immunological disease'};
+function migrate(d){
+  if (d.mig === MIG) return;
+  const s = d.subjects.find(x => isIM(x.name));
+  if (s) s.sections.forEach(sec => sec.items.forEach(it => {
+    let key = it.k.split('/').pop().toLowerCase();
+    if (!IM_NAMES[key]){ const n = it.name.toLowerCase(); const hit = Object.keys(IM_OLD).find(p => n.startsWith(p)); key = hit ? IM_OLD[hit] : key; }
+    if (IM_NAMES[key]){ it.name = IM_NAMES[key]; it.w = weight(it.name); }
+  }));
+  d.mig = MIG;
+}
+function runMigration(){ if (TOKEN && D && D.mig !== MIG) change(migrate, 'rename Internal Medicine lectures'); }
+
 /* ---------- start ---------- */
 async function load(){
   D = TOKEN ? await readLive() : await readPublic();
   D.people ||= []; D.assign ||= {}; D.doctor ||= {}; D.subjects ||= [];
-  render();
+  render(); runMigration();
 }
 (async () => {
   const saved = sessionStorage.getItem('tashir:k') || localStorage.getItem('tashir:k');
