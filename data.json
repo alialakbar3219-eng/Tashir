@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796839615372,
+ "updated": 1796873921662,
  "people": [
   {
    "id": "3219ec85",
@@ -1121,7 +1121,7 @@
        "k": "Pharmacology/Theoretical/lec21",
        "name": "Lec21 - Drugs for Heart Failure I",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/lec22",
