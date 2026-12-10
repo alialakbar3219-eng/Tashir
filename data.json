@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796910156204,
+ "updated": 1796910498889,
  "people": [
   {
    "id": "3219ec85",
@@ -659,12 +659,6 @@
       {
        "k": "Internal Medicine/Theoretical/nutrition1",
        "name": "Lec15 - Nutrition1 - Disorders",
-       "w": 1,
-       "done": false
-      },
-      {
-       "k": "Internal Medicine/Theoretical/nutrition2",
-       "name": "Nutrition2 - Disorders II",
        "w": 1,
        "done": false
       },
@@ -1329,7 +1323,6 @@
   "Pathology/Theoretical/lec35": "21ebfac5",
   "Internal Medicine/Theoretical/~immunological disease": "09b7111e",
   "Internal Medicine/Theoretical/nutrition1": "8769f1a3",
-  "Internal Medicine/Theoretical/nutrition2": "8769f1a3",
   "Immunology/Theoritical/lec16": "3219ec85",
   "Immunology/Theoritical/lec18": "33d9da00",
   "Immunology/Theoritical/lec19": "991eb0c0",
@@ -1498,7 +1491,6 @@
   "Pathology/Theoretical/lec42": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec43": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec44": "Noora Mustafa Kareem",
-  "Internal Medicine/Theoretical/nutrition2": "Ali Sameer Al-Shammaa",
   "Internal Medicine/Theoretical/nutrition3": "Nazar Mahmood",
   "Internal Medicine/Theoretical/~poisoning": "Jalal Abd Ali",
   "Internal Medicine/Theoretical/~environmental medicine": "Nazar Mahmood",
