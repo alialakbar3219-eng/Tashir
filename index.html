@@ -558,17 +558,17 @@ $('#expand').onclick = () => {
 };
 
 /* ---------- one-time update: Internal Medicine lecture names (Dec 2026) ---------- */
-const MIG = 'im-names-2026-12-10';
+const MIG = 'im-names-2026-12-10b';
 const IM_NAMES = {
   '0 - communication1':'Lec01 - Communication', 'git1':'Lec02 - GIT1 - Bile & Jaundice', 'nephro1':'Lec03 - Nephro1 - Oedema & Ascites',
   'nephro2':'Lec04 - Nephro2 - Proteinuria & Hematuria', 'respa1':'Lec05 - Resp1 - Cough & Hemoptysis', 'git2':'Lec06 - GIT2 - Diarrhea & Constipation',
   'git3':'Lec07 - GIT3 - Weight Loss & Obesity', 'respa2':'Lec08 - Resp2 - Dyspnea & Cyanosis', 'cns1':'Lec09 - CNS1 - Consciousness',
   'cns2':'Lec10 - CNS2 - Pain', 'nephro3':'Lec11 - Nephro3 - Fluid & Electrolytes', 'nephro4':'Lec12 - Nephro4 - Hypo-Hyper Na & K',
-  'hema1':'Lec13 - Hematology Introduction', 'nephro5':'Lec14 - Nephro5 - Acid Base Disturbances', 'nutrition1':'Lec15 - Nutritional Disorders',
+  'hema1':'Lec13 - Hematology Introduction', 'nephro5':'Lec14 - Nephro5 - Acid Base Disturbances', 'nutrition1':'Lec15 - Nutrition1 - Disorders', 'nutrition2':'Nutrition2 - Disorders II', 'nutrition3':'Nutrition3 - Vitamins',
   '~immunological disease':'Lec16 - Immunological Diseases'};
 /* match by the old name's start too, in case a lecture was re-added */
 const IM_OLD = {'0 - communication':'0 - communication1','cns1 ':'cns1','cns2 ':'cns2','git1 ':'git1','git2 ':'git2','git3 ':'git3','hema1 ':'hema1',
-  'nephro1 ':'nephro1','nephro2 ':'nephro2','nephro3 ':'nephro3','nephro4 ':'nephro4','nephro5 ':'nephro5','nutrition1 ':'nutrition1',
+  'nephro1 ':'nephro1','nephro2 ':'nephro2','nephro3 ':'nephro3','nephro4 ':'nephro4','nephro5 ':'nephro5','nutrition1 ':'nutrition1','nutrition2 ':'nutrition2','nutrition3 ':'nutrition3',
   'respa1 ':'respa1','respa2 ':'respa2','immunological disease':'~immunological disease'};
 function migrate(d){
   if (d.mig === MIG) return;
