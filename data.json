@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796873927413,
+ "updated": 1796910156204,
  "people": [
   {
    "id": "3219ec85",
@@ -567,20 +567,20 @@
      "items": [
       {
        "k": "Internal Medicine/Theoretical/0 - communication1",
-       "name": "0 - Communication1",
+       "name": "Lec01 - Communication",
        "w": 1,
        "done": false,
        "skip": true
       },
       {
        "k": "Internal Medicine/Theoretical/cns1",
-       "name": "CNS1 - Consciousness",
+       "name": "Lec09 - CNS1 - Consciousness",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/cns2",
-       "name": "CNS2 - Pain",
+       "name": "Lec10 - CNS2 - Pain",
        "w": 1,
        "done": true
       },
@@ -598,73 +598,73 @@
       },
       {
        "k": "Internal Medicine/Theoretical/git1",
-       "name": "GIT1 - Bile & Jaundice",
+       "name": "Lec02 - GIT1 - Bile & Jaundice",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/git2",
-       "name": "GIT2 - Diarrhea & constipation",
+       "name": "Lec06 - GIT2 - Diarrhea & Constipation",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/git3",
-       "name": "GIT3 - Weight loss & obesity",
+       "name": "Lec07 - GIT3 - Weight Loss & Obesity",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/hema1",
-       "name": "Hema1 - Introduction",
+       "name": "Lec13 - Hematology Introduction",
        "w": 1,
        "done": false
       },
       {
        "k": "Internal Medicine/Theoretical/~immunological disease",
-       "name": "Immunological disease",
+       "name": "Lec16 - Immunological Diseases",
        "w": 1,
        "done": false
       },
       {
        "k": "Internal Medicine/Theoretical/nephro1",
-       "name": "Nephro1 - Oedema and Ascites",
+       "name": "Lec03 - Nephro1 - Oedema & Ascites",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/nephro2",
-       "name": "Nephro2 - Proteinuria&Henaturia",
+       "name": "Lec04 - Nephro2 - Proteinuria & Hematuria",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/nephro3",
-       "name": "Nephro3 - Fluid and Electrolytes",
+       "name": "Lec11 - Nephro3 - Fluid & Electrolytes",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/nephro4",
-       "name": "Nephro4 - hypohyper Na-K",
+       "name": "Lec12 - Nephro4 - Hypo-Hyper Na & K",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/nephro5",
-       "name": "Nephro5 - Acid Base disturbances",
+       "name": "Lec14 - Nephro5 - Acid Base Disturbances",
        "w": 1,
        "done": false
       },
       {
        "k": "Internal Medicine/Theoretical/nutrition1",
-       "name": "Nutrition1 - Disorders",
+       "name": "Lec15 - Nutrition1 - Disorders",
        "w": 1,
        "done": false
       },
       {
        "k": "Internal Medicine/Theoretical/nutrition2",
-       "name": "Nutrition2 - Disorderds II",
+       "name": "Nutrition2 - Disorders II",
        "w": 1,
        "done": false
       },
@@ -682,13 +682,13 @@
       },
       {
        "k": "Internal Medicine/Theoretical/respa1",
-       "name": "Respa1 - Cough and Hemoptysis",
+       "name": "Lec05 - Resp1 - Cough & Hemoptysis",
        "w": 1,
        "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/respa2",
-       "name": "Respa2 - dyspnea & cyanosis",
+       "name": "Lec08 - Resp2 - Dyspnea & Cyanosis",
        "w": 1,
        "done": true
       }
@@ -1516,5 +1516,6 @@
   "Pharmacology/Theoretical/lec30": "Fouad K.G.",
   "Pharmacology/Theoretical/lec31": "Fouad K.G.",
   "Bacteriology & Mycology/Practical/lab4": "Anmar Layth"
- }
+ },
+ "mig": "im-names-2026-12-10b"
 }
