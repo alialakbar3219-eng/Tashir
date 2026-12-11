@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796985870153,
+ "updated": 1796985930938,
  "people": [
   {
    "id": "3219ec85",
@@ -1183,7 +1183,8 @@
        "k": "Pharmacology/Theoretical/lec30",
        "name": "Lec30 - Antiarrhythmics II",
        "w": 1,
-       "done": false
+       "done": false,
+       "skip": true
       },
       {
        "k": "Pharmacology/Theoretical/lec31",
