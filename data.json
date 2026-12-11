@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796987474468,
+ "updated": 1796987481610,
  "people": [
   {
    "id": "3219ec85",
@@ -1382,7 +1382,8 @@
   "Immunology/Theoritical/5b52a2ca": "3219ec85",
   "Pathology/Theoretical/lec38": "fdc40da2",
   "Pathology/Theoretical/lec40": "fdc40da2",
-  "Pathology/Theoretical/lec39": "fdc40da2"
+  "Pathology/Theoretical/lec39": "fdc40da2",
+  "Bacteriology & Mycology/Theoritical Myco/lec7": "9c603825"
  },
  "doctor": {
   "Immunology/Theoritical/lec4": "Mohammed R.Ali",
