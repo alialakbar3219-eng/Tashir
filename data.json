@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796986279995,
+ "updated": 1796986299935,
  "people": [
   {
    "id": "3219ec85",
@@ -1011,6 +1011,12 @@
     {
      "name": "Theoretical",
      "items": [
+      {
+       "k": "Pharmacology/Theoretical/a6da7f3b",
+       "name": "Antiepleptic drugs I",
+       "w": 1,
+       "done": false
+      },
       {
        "k": "Pharmacology/Theoretical/d2da2b6e",
        "name": "CNS Depressant",
