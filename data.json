@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796986032032,
+ "updated": 1796986039241,
  "people": [
   {
    "id": "3219ec85",
@@ -929,12 +929,6 @@
        "done": false
       },
       {
-       "k": "Pathology/Theoretical/lec41",
-       "name": "Lec41 - Resp4",
-       "w": 1,
-       "done": false
-      },
-      {
        "k": "Pathology/Theoretical/lec42",
        "name": "Lec42 - Resp5",
        "w": 1,
@@ -1507,7 +1501,6 @@
   "Pathology/Theoretical/lec38": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec39": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec40": "Noora Mustafa Kareem",
-  "Pathology/Theoretical/lec41": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec42": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec43": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec44": "Noora Mustafa Kareem",
