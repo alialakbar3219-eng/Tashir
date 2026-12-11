@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796986067873,
+ "updated": 1796986071162,
  "people": [
   {
    "id": "3219ec85",
@@ -836,7 +836,7 @@
        "k": "Pathology/Theoretical/lec25",
        "name": "Lec25 - Megaloblastic Anaemia",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Theoretical/lec26",
