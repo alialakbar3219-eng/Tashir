@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796986041398,
+ "updated": 1796986062177,
  "people": [
   {
    "id": "3219ec85",
@@ -860,7 +860,7 @@
        "k": "Pathology/Theoretical/lec29",
        "name": "Lec29 - Acute Leukaemia",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Theoretical/lec30",
