@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796910599260,
+ "updated": 1796985767756,
  "people": [
   {
    "id": "3219ec85",
@@ -468,6 +468,12 @@
       {
        "k": "Immunology/Theoritical/lec20",
        "name": "Lec20 - Transplantation",
+       "w": 1,
+       "done": false
+      },
+      {
+       "k": "Immunology/Theoritical/261b2aa2",
+       "name": "Lec21 - Vaccination",
        "w": 1,
        "done": false
       }
