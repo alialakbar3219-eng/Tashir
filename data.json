@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796985849000,
+ "updated": 1796985857987,
  "people": [
   {
    "id": "3219ec85",
@@ -473,7 +473,7 @@
       },
       {
        "k": "Immunology/Theoritical/261b2aa2",
-       "name": "Lec21 - Vaccination",
+       "name": "Vaccination",
        "w": 1,
        "done": false
       },
