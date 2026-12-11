@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796991448756,
+ "updated": 1797005007576,
  "people": [
   {
    "id": "3219ec85",
@@ -1256,7 +1256,7 @@
        "k": "Pharmacology/Practical/lab7",
        "name": "Lab7 - Histamine & Adrenaline effects",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Practical/lab8",
