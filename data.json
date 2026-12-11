@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796986248776,
+ "updated": 1796986279995,
  "people": [
   {
    "id": "3219ec85",
@@ -1011,6 +1011,12 @@
     {
      "name": "Theoretical",
      "items": [
+      {
+       "k": "Pharmacology/Theoretical/d2da2b6e",
+       "name": "CNS Depressant",
+       "w": 1,
+       "done": false
+      },
       {
        "k": "Pharmacology/Theoretical/lec1",
        "name": "Lec1 - Genral Pharmacology",
