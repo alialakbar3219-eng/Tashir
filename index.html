@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#0D0D0F">
 <title>Tashir Dashboard</title>
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<script>document.documentElement.classList.add("intro");setTimeout(()=>document.documentElement.classList.remove("intro"),1400);</script>
 <style>
   :root{
     --bg:#0D0D0F; --bg2:#151518; --panel:#1C1C20; --elev:#242428;
@@ -312,6 +313,75 @@
     .top .btn{width:34px;padding:0;justify-content:center;flex:none}
     .sum{padding:16px;gap:14px}.sum .big{font-size:30px}
     .btn{padding:0 11px}
+  }
+
+  /* ===== Lecture cards ===== */
+  .items{display:flex;flex-direction:column;gap:6px;padding:2px 10px 8px}
+  .row{margin:0;padding:11px 12px 11px 11px;gap:12px;border-radius:13px;
+       background:rgba(var(--ink),.025);border:1px solid rgba(var(--ink),.05);
+       transition:background .18s,border-color .18s,transform .2s var(--spring),box-shadow .2s var(--spring)}
+  .row:hover{background:rgba(var(--ink),.05);border-color:rgba(var(--ink),.09);transform:translateY(-1px);box-shadow:var(--sh-1)}
+  .ck{width:22px;height:22px;border-radius:50%;margin-top:0}
+  .ck svg{width:11px;height:11px}
+  .nm{font:550 14px/1.35 var(--font);letter-spacing:-.006em;color:var(--fg)}
+  .meta{margin-top:5px;gap:7px}
+  .doc{display:inline-flex;align-items:flex-start;gap:5px;font-size:12px;line-height:1.35;color:var(--fg2)}
+  span.doc::before{margin-top:2px}
+  span.doc::before{content:"";width:12px;height:12px;flex:none;opacity:.7;background:currentColor;
+     -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21a8 8 0 0 1 16 0'/%3E%3C/svg%3E") center/contain no-repeat;
+             mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21a8 8 0 0 1 16 0'/%3E%3C/svg%3E") center/contain no-repeat}
+  .chip{padding:3px 9px 3px 7px;font-size:11.5px;background:rgba(var(--ink),.06)}
+  .w2{font:600 10px/1.6 var(--font);border:0;background:rgba(var(--ink),.07);color:var(--fg2);border-radius:6px;padding:0 6px}
+  /* marked */
+  .done{background:color-mix(in srgb,var(--ok) 6%,transparent);border-color:color-mix(in srgb,var(--ok) 14%,transparent)}
+  .done:hover{background:color-mix(in srgb,var(--ok) 9%,transparent)}
+  .done .nm{color:var(--fg2);font-weight:500}
+  .done .meta{opacity:.75}
+  /* won't be marked */
+  .skip{background:transparent;border-style:dashed;border-color:rgba(var(--ink),.1)}
+  .skip .ck{border-radius:50%}
+  /* assigned to the selected person stays vivid, others fade */
+  .row.dim{opacity:.3;transform:none;box-shadow:none}
+  .pick{padding:4px 2px 10px 44px}
+  html[data-theme="light"] .row{background:#fff;border-color:rgba(0,0,0,.06);box-shadow:0 1px 1px rgba(0,0,0,.02)}
+  html[data-theme="light"] .row:hover{box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  html[data-theme="light"] .done{background:color-mix(in srgb,var(--ok) 6%,#fff);border-color:color-mix(in srgb,var(--ok) 18%,transparent)}
+  html[data-theme="light"] .list{background:var(--bg)}
+  html[data-theme="light"] .skip{background:transparent}
+  @media (max-width:560px){ .items{padding:2px 8px 8px} .row{padding:12px} .ck{width:26px;height:26px} .pick{padding-left:12px} }
+
+  /* ===== Director pass ===== */
+  /* animations only on first load, never on re-render */
+  html:not(.intro) .sum,html:not(.intro) .col,html:not(.intro) aside,html:not(.intro) .list,html:not(.intro) .loading{animation:none}
+  .done .ck svg{animation:none}
+  .row.justmarked .ck svg{animation:pop .3s var(--spring)}
+  /* one baseline for every subject header */
+  .ch .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ch{display:flex;flex-direction:column}
+  /* one left edge for section labels and lecture cards */
+  .sec{padding:16px 16px 8px 14px}
+  .items{padding:2px 12px 10px}
+  .list{padding-bottom:4px}
+  /* People panel aligns with the summary card */
+  @media (min-width:1001px){ aside{margin-top:92px;top:110px} }
+  aside .ah{padding-bottom:12px;border-bottom:1px solid var(--bd)}
+  .pbody{margin-top:10px}
+  .un{font-variant-numeric:tabular-nums}
+  /* summary: number + label read as one unit, legend breathes */
+  .sum .big small{color:var(--fg2);font-weight:500}
+  .sum .legend{gap:16px;font-size:12px}
+  .sum .legend i{border-radius:50%;width:7px;height:7px}
+  /* section chips quieter, counts aligned */
+  .sec .sn{font-size:10.5px;letter-spacing:.06em;padding:3px 8px}
+  .sec .sc{font-size:11.5px}
+  /* buttons: one height, one radius, one weight */
+  .btn,.endb,.pick button{font-weight:500}
+  .endb{border-radius:999px;height:32px}
+  .pick button{border-radius:999px}
+  .add input,.add button{border-radius:10px;height:36px}
+  @media (max-width:560px){
+    .sec{padding:14px 14px 8px 12px} .items{padding:2px 10px 10px}
+    .ch .n{font-size:16.5px}
   }
 </style>
 </head>
@@ -710,6 +780,9 @@ document.getElementById("themeBtn").addEventListener("click",()=>{
 });
 
 (()=>{const t=document.querySelector(".top");if(!t)return;const f=()=>t.style.borderBottomColor=scrollY>8?"var(--bd)":"transparent";addEventListener("scroll",f,{passive:true});f();})();
+
+document.addEventListener("click",e=>{const r=e.target.closest&&e.target.closest(".ck");if(!r)return;const row=r.closest(".row");const n=row&&row.querySelector(".nm .t")&&row.querySelector(".nm .t").textContent;
+ requestAnimationFrame(()=>setTimeout(()=>{document.querySelectorAll(".row.done .nm .t").forEach(t=>{if(t.textContent===n)t.closest(".row").classList.add("justmarked")})},30));},true);
 </script>
 </body>
 </html>
