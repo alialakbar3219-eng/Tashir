@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796986039241,
+ "updated": 1796986041398,
  "people": [
   {
    "id": "3219ec85",
@@ -927,12 +927,6 @@
        "name": "Lec40 - Resp3",
        "w": 1,
        "done": false
-      },
-      {
-       "k": "Pathology/Theoretical/lec42",
-       "name": "Lec42 - Resp5",
-       "w": 1,
-       "done": false
       }
      ]
     },
@@ -1501,7 +1495,6 @@
   "Pathology/Theoretical/lec38": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec39": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec40": "Noora Mustafa Kareem",
-  "Pathology/Theoretical/lec42": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec43": "Noora Mustafa Kareem",
   "Pathology/Theoretical/lec44": "Noora Mustafa Kareem",
   "Internal Medicine/Theoretical/nutrition3": "Nazar Mahmood",
