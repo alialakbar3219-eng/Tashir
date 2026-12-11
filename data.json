@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796986062177,
+ "updated": 1796986065226,
  "people": [
   {
    "id": "3219ec85",
@@ -872,7 +872,7 @@
        "k": "Pathology/Theoretical/lec31",
        "name": "Lec31 - Chronic Leukaemia",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Theoretical/lec32",
