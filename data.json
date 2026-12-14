@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797270209916,
+ "updated": 1797270220972,
  "people": [
   {
    "id": "3219ec85",
@@ -1027,7 +1027,7 @@
        "k": "Pharmacology/Theoretical/5ddf721a",
        "name": "AUTACOIDS",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/d2da2b6e",
