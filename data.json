@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797270237555,
+ "updated": 1797270270296,
  "people": [
   {
    "id": "3219ec85",
@@ -1203,7 +1203,7 @@
        "k": "Pharmacology/Theoretical/lec31",
        "name": "Lec31 - Antidepressants I",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/438e2830",
