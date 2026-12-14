@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797270277228,
+ "updated": 1797270281106,
  "people": [
   {
    "id": "3219ec85",
@@ -1172,7 +1172,7 @@
        "k": "Pharmacology/Theoretical/lec26",
        "name": "Lec26 - Local anesthetics",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/lec27",
