@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797270270296,
+ "updated": 1797270277228,
  "people": [
   {
    "id": "3219ec85",
@@ -1184,7 +1184,7 @@
        "k": "Pharmacology/Theoretical/lec28",
        "name": "Lec28 - General Anesthetics",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/lec29",
