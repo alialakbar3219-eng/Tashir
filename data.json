@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797319050975,
+ "updated": 1797319072177,
  "people": [
   {
    "id": "3219ec85",
@@ -458,7 +458,7 @@
        "k": "Immunology/Theoritical/lec18",
        "name": "Lec18 - Tolerance",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Theoritical/lec19",
