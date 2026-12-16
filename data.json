@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797452116298,
+ "updated": 1797452698303,
  "people": [
   {
    "id": "3219ec85",
@@ -221,7 +221,8 @@
        "w": 1,
        "done": false
       }
-     ]
+     ],
+     "ended": true
     },
     {
      "name": "Theoritical Myco",
