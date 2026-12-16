@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797451578912,
+ "updated": 1797451582445,
  "people": [
   {
    "id": "3219ec85",
@@ -1021,7 +1021,7 @@
        "k": "Pharmacology/Theoretical/5f8371e1",
        "name": "Antiepleptic drugs II",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/5ddf721a",
