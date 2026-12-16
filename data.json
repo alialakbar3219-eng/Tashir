@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797452703251,
+ "updated": 1797452799617,
  "people": [
   {
    "id": "3219ec85",
@@ -218,6 +218,12 @@
       {
        "k": "Bacteriology & Mycology/Theoritical Bacterio/lec15",
        "name": "Lec15 - Chlamydia, Rickettsiae, Ehrlichia and Anaplasma",
+       "w": 1,
+       "done": false
+      },
+      {
+       "k": "Bacteriology & Mycology/Theoritical Bacterio/a05c5d10",
+       "name": "Vibrios, Campylobacters & Helicobacter",
        "w": 1,
        "done": false
       }
