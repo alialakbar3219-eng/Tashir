@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797460708664,
+ "updated": 1797460721989,
  "people": [
   {
    "id": "3219ec85",
@@ -889,7 +889,7 @@
        "k": "Pathology/Theoretical/lec32",
        "name": "Lec32 - Transfusion Therapy",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Theoretical/lec33",
