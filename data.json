@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797452826131,
+ "updated": 1797452855257,
  "people": [
   {
    "id": "3219ec85",
@@ -272,7 +272,7 @@
        "k": "Bacteriology & Mycology/Theoritical Myco/lec7",
        "name": "Lec7 - Blastomycosis & Aspergillosis",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Bacteriology & Mycology/Theoritical Myco/lec8",
