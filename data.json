@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797452799617,
+ "updated": 1797452804585,
  "people": [
   {
    "id": "3219ec85",
@@ -1401,7 +1401,8 @@
   "Internal Medicine/Theoretical/nutrition3": "991eb0c0",
   "Internal Medicine/Theoretical/~environmental medicine": "991eb0c0",
   "Immunology/Theoritical/261b2aa2": "5dd3f3ed",
-  "Pharmacology/Theoretical/lec22": "d1d7b1de"
+  "Pharmacology/Theoretical/lec22": "d1d7b1de",
+  "Bacteriology & Mycology/Theoritical Bacterio/a05c5d10": "76e9b00f"
  },
  "doctor": {
   "Immunology/Theoritical/lec4": "Mohammed R.Ali",
