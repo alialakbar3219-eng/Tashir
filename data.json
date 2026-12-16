@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797451593798,
+ "updated": 1797452116298,
  "people": [
   {
    "id": "3219ec85",
@@ -446,7 +446,7 @@
        "k": "Immunology/Theoritical/lec14",
        "name": "Lec14+15 - IR to infectious diseases",
        "w": 2,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Theoritical/lec16",
