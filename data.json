@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797452804585,
+ "updated": 1797452826131,
  "people": [
   {
    "id": "3219ec85",
@@ -248,7 +248,7 @@
        "k": "Bacteriology & Mycology/Theoritical Myco/lec3",
        "name": "Lec3 - Dermatophytoses",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Bacteriology & Mycology/Theoritical Myco/lec4",
