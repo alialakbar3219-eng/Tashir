@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797452872458,
+ "updated": 1797452884156,
  "people": [
   {
    "id": "3219ec85",
@@ -283,6 +283,12 @@
       {
        "k": "Bacteriology & Mycology/Theoritical Myco/lec9",
        "name": "Lec9 - Miscellaneous fungi",
+       "w": 1,
+       "done": false
+      },
+      {
+       "k": "Bacteriology & Mycology/Theoritical Myco/a89acee9",
+       "name": "Mycoplasma",
        "w": 1,
        "done": false
       }
