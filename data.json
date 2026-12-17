@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797501451993,
+ "updated": 1797538851122,
  "people": [
   {
    "id": "3219ec85",
@@ -463,7 +463,7 @@
        "k": "Immunology/Theoritical/lec16",
        "name": "Lec16+17 - Hypersensitivity",
        "w": 2,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Theoritical/lec18",
