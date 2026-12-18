@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600564120,
+ "updated": 1797600566636,
  "people": [
   {
    "id": "3219ec85",
@@ -1290,12 +1290,6 @@
       {
        "k": "Pharmacology/Practical/lab10",
        "name": "Lab10 -",
-       "w": 1,
-       "done": false
-      },
-      {
-       "k": "Pharmacology/Practical/lab11",
-       "name": "Lab11 -",
        "w": 1,
        "done": false
       }
