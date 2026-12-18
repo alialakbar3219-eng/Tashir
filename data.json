@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600569368,
+ "updated": 1797600599472,
  "people": [
   {
    "id": "3219ec85",
@@ -1289,7 +1289,7 @@
       },
       {
        "k": "Pharmacology/Practical/lab10",
-       "name": "Lab10 -",
+       "name": "Lab10 - Dose Calculation",
        "w": 1,
        "done": false
       }
