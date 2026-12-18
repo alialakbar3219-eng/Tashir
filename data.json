@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600878983,
+ "updated": 1797603538890,
  "people": [
   {
    "id": "3219ec85",
@@ -1256,7 +1256,7 @@
        "k": "Pharmacology/Practical/lab4",
        "name": "Lab4 - Problem Solving in kinetcs and dynamics",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Practical/lab5",
