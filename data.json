@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600223707,
+ "updated": 1797600238409,
  "people": [
   {
    "id": "3219ec85",
@@ -1237,7 +1237,7 @@
        "k": "Pharmacology/Practical/lab1",
        "name": "Lab1 - handling 2026",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Practical/lab2",
