@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797603542266,
+ "updated": 1797603624049,
  "people": [
   {
    "id": "3219ec85",
@@ -231,7 +231,7 @@
        "k": "Bacteriology & Mycology/Theoritical Bacterio/a05c5d10",
        "name": "Leec17 - Vibrios, Campylobacters & Helicobacter",
        "w": 1,
-       "done": false
+       "done": true
       }
      ]
     },
