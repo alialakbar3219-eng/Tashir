@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600555684,
+ "updated": 1797600564120,
  "people": [
   {
    "id": "3219ec85",
@@ -1596,7 +1596,8 @@
   "Pharmacology/Theoretical/d2da2b6e": "Fouad K.G.",
   "Pharmacology/Theoretical/a6da7f3b": "Fouad K.G.",
   "Bacteriology & Mycology/Theoritical Bacterio/a05c5d10": "Thanaa Rasheed",
-  "Bacteriology & Mycology/Theoritical Bacterio/32a11cc9": "Jabbar Salman Hassan"
+  "Bacteriology & Mycology/Theoritical Bacterio/32a11cc9": "Jabbar Salman Hassan",
+  "Pharmacology/Practical/lab9": "Farrah Rasool"
  },
  "mig": "im-names-2026-12-10b"
 }
