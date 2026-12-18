@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600796666,
+ "updated": 1797600800426,
  "people": [
   {
    "id": "3219ec85",
@@ -1413,7 +1413,8 @@
   "Pharmacology/Practical/lab3": "298e2286",
   "Pharmacology/Practical/lab2": "298e2286",
   "Pharmacology/Practical/lab7": "5dd3f3ed",
-  "Pathology/Practical/lab10": "3219ec85"
+  "Pathology/Practical/lab10": "3219ec85",
+  "Pharmacology/Practical/lab10": "5dd3f3ed"
  },
  "doctor": {
   "Immunology/Theoritical/lec4": "Mohammed R.Ali",
