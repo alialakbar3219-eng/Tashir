@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600800426,
+ "updated": 1797600875613,
  "people": [
   {
    "id": "3219ec85",
@@ -325,7 +325,7 @@
        "k": "Bacteriology & Mycology/Practical/lab4",
        "name": "Lab4 - Upper Respiratory Swabs",
        "w": 1,
-       "done": true
+       "done": false
       },
       {
        "k": "Bacteriology & Mycology/Practical/lab5",
