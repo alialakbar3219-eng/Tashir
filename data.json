@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600238409,
+ "updated": 1797600241480,
  "people": [
   {
    "id": "3219ec85",
@@ -1243,7 +1243,7 @@
        "k": "Pharmacology/Practical/lab2",
        "name": "Lab2 - Route of administration I",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Practical/lab3",
