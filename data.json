@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797600187274,
+ "updated": 1797600202918,
  "people": [
   {
    "id": "3219ec85",
@@ -218,6 +218,12 @@
       {
        "k": "Bacteriology & Mycology/Theoritical Bacterio/lec15",
        "name": "Lec15 - Chlamydia, Rickettsiae, Ehrlichia and Anaplasma",
+       "w": 1,
+       "done": false
+      },
+      {
+       "k": "Bacteriology & Mycology/Theoritical Bacterio/32a11cc9",
+       "name": "Lec16 - Mycoplasma",
        "w": 1,
        "done": false
       },
