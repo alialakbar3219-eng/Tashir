@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797603538890,
+ "updated": 1797603542266,
  "people": [
   {
    "id": "3219ec85",
@@ -1280,7 +1280,7 @@
        "k": "Pharmacology/Practical/lab8",
        "name": "Lab8 - Parasympathetic",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Practical/lab9",
