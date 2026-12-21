@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843577721,
+ "updated": 1797843601855,
  "people": [
   {
    "id": "3219ec85",
@@ -920,7 +920,7 @@
        "k": "Pathology/Theoretical/lec36",
        "name": "Lec36 - CVS4",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Theoretical/lec37",
