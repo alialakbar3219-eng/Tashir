@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843847727,
+ "updated": 1797843902206,
  "people": [
   {
    "id": "3219ec85",
@@ -530,7 +530,7 @@
        "k": "Immunology/Practical/lab4",
        "name": "Lab4 - CFT, neutralization",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Practical/lab5",
