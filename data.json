@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797603628475,
+ "updated": 1797843577721,
  "people": [
   {
    "id": "3219ec85",
@@ -1286,7 +1286,7 @@
        "k": "Pharmacology/Practical/lab9",
        "name": "Lab9 - Effects of drugs on eye pupil",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Practical/lab10",
