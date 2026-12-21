@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843685061,
+ "updated": 1797843749411,
  "people": [
   {
    "id": "3219ec85",
@@ -985,7 +985,7 @@
        "k": "Pathology/Practical/lab5",
        "name": "Lab5 - Immunopathology",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Practical/lab6",
