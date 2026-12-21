@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843902206,
+ "updated": 1797843938590,
  "people": [
   {
    "id": "3219ec85",
@@ -566,7 +566,7 @@
        "k": "Immunology/Practical/lab10",
        "name": "Lab10 - IHC , ICC",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Practical/lab11",
