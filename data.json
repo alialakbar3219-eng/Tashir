@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843938590,
+ "updated": 1797844068329,
  "people": [
   {
    "id": "3219ec85",
@@ -121,6 +121,12 @@
    "name": "ارقم",
    "code": "Aq",
    "color": "#facc15"
+  },
+  {
+   "id": "aa3e0b3b",
+   "name": "زهراء",
+   "code": "",
+   "color": "#ff6361"
   }
  ],
  "subjects": [
