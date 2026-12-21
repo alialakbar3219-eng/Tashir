@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843653961,
+ "updated": 1797843661602,
  "people": [
   {
    "id": "3219ec85",
@@ -946,8 +946,7 @@
        "w": 1,
        "done": true
       }
-     ],
-     "ended": true
+     ]
     },
     {
      "name": "Practical",
