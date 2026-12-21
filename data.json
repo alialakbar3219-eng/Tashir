@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843749411,
+ "updated": 1797843753037,
  "people": [
   {
    "id": "3219ec85",
@@ -991,7 +991,7 @@
        "k": "Pathology/Practical/lab6",
        "name": "Lab6 - Neoplasia",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Practical/lab7",
