@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843601855,
+ "updated": 1797843604021,
  "people": [
   {
    "id": "3219ec85",
@@ -944,7 +944,7 @@
        "k": "Pathology/Theoretical/lec40",
        "name": "Lec40 - Resp3",
        "w": 1,
-       "done": false
+       "done": true
       }
      ]
     },
