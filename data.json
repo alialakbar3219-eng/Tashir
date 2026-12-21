@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797843764919,
+ "updated": 1797843798030,
  "people": [
   {
    "id": "3219ec85",
@@ -1021,7 +1021,7 @@
        "k": "Pathology/Practical/lab11",
        "name": "Lab11 - CVS",
        "w": 1,
-       "done": false
+       "done": true
       }
      ],
      "ended": true
