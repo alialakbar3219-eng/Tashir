@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797953947307,
+ "updated": 1797953954349,
  "people": [
   {
    "id": "3219ec85",
@@ -698,7 +698,7 @@
        "k": "Internal Medicine/Theoretical/nutrition1",
        "name": "Lec15 - Nutrition1 - Disorders",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/nutrition3",
