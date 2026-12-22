@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797953944397,
+ "updated": 1797953947307,
  "people": [
   {
    "id": "3219ec85",
@@ -662,7 +662,7 @@
        "k": "Internal Medicine/Theoretical/~immunological disease",
        "name": "Lec16 - Immunological Diseases",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Internal Medicine/Theoretical/nephro1",
