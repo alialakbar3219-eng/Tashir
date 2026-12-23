@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798003247043,
+ "updated": 1798003249119,
  "people": [
   {
    "id": "3219ec85",
@@ -1021,7 +1021,7 @@
        "k": "Pathology/Practical/lab10",
        "name": "Lab10 - Hemodynamic",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Practical/lab11",
