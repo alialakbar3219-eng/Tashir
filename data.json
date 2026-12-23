@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1797953954349,
+ "updated": 1798003241887,
  "people": [
   {
    "id": "3219ec85",
@@ -967,7 +967,7 @@
        "k": "Pathology/Practical/lab1",
        "name": "Lab1 - Introduction to pathology and specimen preparation",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Practical/lab2",
