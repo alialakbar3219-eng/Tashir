@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798003243977,
+ "updated": 1798003247043,
  "people": [
   {
    "id": "3219ec85",
@@ -1003,7 +1003,7 @@
        "k": "Pathology/Practical/lab7",
        "name": "Lab7 - Neplasia Malignant tumours",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Practical/lab8",
