@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798003252430,
+ "updated": 1798003254080,
  "people": [
   {
    "id": "3219ec85",
@@ -1009,7 +1009,7 @@
        "k": "Pathology/Practical/lab8",
        "name": "Lab8 - Anaemia",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Practical/lab9",
