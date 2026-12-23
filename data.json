@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798006733848,
+ "updated": 1798006826117,
  "people": [
   {
    "id": "3219ec85",
@@ -307,12 +307,6 @@
       {
        "k": "Bacteriology & Mycology/Theoritical Myco/lec9",
        "name": "Lec9 - Miscellaneous fungi",
-       "w": 1,
-       "done": false
-      },
-      {
-       "k": "Bacteriology & Mycology/Theoritical Myco/a89acee9",
-       "name": "Mycoplasma",
        "w": 1,
        "done": false
       }
@@ -1433,7 +1427,6 @@
   "Immunology/Theoritical/261b2aa2": "5dd3f3ed",
   "Pharmacology/Theoretical/lec22": "d1d7b1de",
   "Bacteriology & Mycology/Theoritical Bacterio/a05c5d10": "76e9b00f",
-  "Bacteriology & Mycology/Theoritical Myco/a89acee9": "991eb0c0",
   "Pharmacology/Practical/lab1": "298e2286",
   "Pharmacology/Practical/lab3": "298e2286",
   "Pharmacology/Practical/lab2": "298e2286",
