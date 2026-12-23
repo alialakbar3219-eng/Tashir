@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798007274198,
+ "updated": 1798026564515,
  "people": [
   {
    "id": "3219ec85",
@@ -337,7 +337,7 @@
        "k": "Bacteriology & Mycology/Practical/lab2",
        "name": "Lab2 - Tech. in Bacterio",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Bacteriology & Mycology/Practical/lab3",
