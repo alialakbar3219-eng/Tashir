@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798004879208,
+ "updated": 1798005469099,
  "people": [
   {
    "id": "3219ec85",
@@ -1202,7 +1202,7 @@
        "k": "Pharmacology/Theoretical/lec24",
        "name": "Lec24 - Antipsychotics",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/lec25",
