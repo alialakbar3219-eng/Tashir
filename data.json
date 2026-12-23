@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798003254080,
+ "updated": 1798003257359,
  "people": [
   {
    "id": "3219ec85",
@@ -973,7 +973,7 @@
        "k": "Pathology/Practical/lab2",
        "name": "Lab2 - Acute inflammation lab",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Practical/lab3",
