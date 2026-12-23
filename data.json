@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798003290583,
+ "updated": 1798003296520,
  "people": [
   {
    "id": "3219ec85",
@@ -219,7 +219,7 @@
        "k": "Bacteriology & Mycology/Theoritical Bacterio/lec14",
        "name": "Lec14 - Aerobic non-spore forming gram positive bacilli",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Bacteriology & Mycology/Theoritical Bacterio/lec15",
