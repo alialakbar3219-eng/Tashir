@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798003241887,
+ "updated": 1798003243977,
  "people": [
   {
    "id": "3219ec85",
@@ -985,7 +985,7 @@
        "k": "Pathology/Practical/lab4",
        "name": "Lab4 - granulomatous inflammation lab",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pathology/Practical/lab5",
