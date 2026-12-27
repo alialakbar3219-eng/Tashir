@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798378052646,
+ "updated": 1798378058602,
  "people": [
   {
    "id": "3219ec85",
@@ -596,7 +596,7 @@
        "k": "Immunology/Practical/lab11",
        "name": "Lab11 - HLA Typing",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Practical/lab12",
