@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798747414928,
+ "updated": 1798747419279,
  "people": [
   {
    "id": "3219ec85",
@@ -1226,7 +1226,7 @@
        "k": "Pharmacology/Theoretical/lec27",
        "name": "Lec27 - Parkinson",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/lec28",
