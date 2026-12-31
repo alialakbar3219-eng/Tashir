@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798738431617,
+ "updated": 1798738432860,
  "people": [
   {
    "id": "3219ec85",
@@ -386,7 +386,7 @@
        "k": "Bacteriology & Mycology/Practical/lab10",
        "name": "Lab10 - Myco2 - systemic mycosis",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Bacteriology & Mycology/Practical/lab11",
