@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798738408309,
+ "updated": 1798738431617,
  "people": [
   {
    "id": "3219ec85",
@@ -380,7 +380,7 @@
        "k": "Bacteriology & Mycology/Practical/lab9",
        "name": "Lab9 - Myco1",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Bacteriology & Mycology/Practical/lab10",
