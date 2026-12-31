@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798738436928,
+ "updated": 1798747414928,
  "people": [
   {
    "id": "3219ec85",
@@ -1184,7 +1184,7 @@
        "k": "Pharmacology/Theoretical/lec20",
        "name": "Lec20 - Antianginal II",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Pharmacology/Theoretical/lec21",
