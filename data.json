@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798378058602,
+ "updated": 1798738397343,
  "people": [
   {
    "id": "3219ec85",
@@ -572,7 +572,7 @@
        "k": "Immunology/Practical/lab7",
        "name": "Lab7 - ELISA",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Practical/lab8",
