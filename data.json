@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798738434143,
+ "updated": 1798738436928,
  "people": [
   {
    "id": "3219ec85",
@@ -392,7 +392,7 @@
        "k": "Bacteriology & Mycology/Practical/lab11",
        "name": "Lab11 - Myco3 - Cutaneous&Superficial",
        "w": 1,
-       "done": false
+       "done": true
       }
      ],
      "ended": true
