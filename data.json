@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798738399245,
+ "updated": 1798738400642,
  "people": [
   {
    "id": "3219ec85",
@@ -584,7 +584,7 @@
        "k": "Immunology/Practical/lab9",
        "name": "Lab9 - Rapid Diagnostic Tests",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Practical/lab10",
