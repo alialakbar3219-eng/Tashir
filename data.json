@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798738397343,
+ "updated": 1798738399245,
  "people": [
   {
    "id": "3219ec85",
@@ -602,7 +602,7 @@
        "k": "Immunology/Practical/lab12",
        "name": "Lab12 - Hypersenstivity",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Immunology/Practical/lab13",
