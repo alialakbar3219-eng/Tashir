@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1798747419279,
+ "updated": 1798788958528,
  "people": [
   {
    "id": "3219ec85",
@@ -219,7 +219,7 @@
        "k": "Bacteriology & Mycology/Theoritical Bacterio/lec12",
        "name": "Lec12 - Normal Microbiota & Probiotics",
        "w": 1,
-       "done": false
+       "done": true
       },
       {
        "k": "Bacteriology & Mycology/Theoritical Bacterio/lec13",
